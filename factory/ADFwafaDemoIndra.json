@@ -1,0 +1,16 @@
+{
+	"name": "ADFwafaDemoIndra",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "e87960c6-41da-46bd-9bcf-cc714c7973a5",
+		"tenantId": "c84526a2-bd67-4119-8ab3-eaab0b9d1f3f"
+	}
+}
